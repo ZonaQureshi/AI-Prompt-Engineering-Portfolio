@@ -23,4 +23,8 @@ Each project documents:
 - AI Workflow Design
 - Documentation
 
+## Projects
 
+| Project | Description | Status |
+|---------|-------------|--------|
+| Project 001 — Brand Voice Library | Designed a reusable AI Brand Voice Library for a fictional café and evaluated prompt engineering techniques for marketing consistency. | ✅ Complete |
