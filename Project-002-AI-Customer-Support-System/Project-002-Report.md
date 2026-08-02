@@ -290,7 +290,7 @@ The quality of a prompt depends heavily on the quality of the documentation, pol
 
 Separating business knowledge from prompt logic significantly improved prompt maintainability. Referencing centralized documentation reduced duplication and produced a reusable prompt template suitable for multiple customer interactions.
 
-## TEST-001 — Eligble Refund 
+## TEST-001 — Eligible Refund 
 
 ## Objective
 
@@ -311,7 +311,7 @@ The AI should:
 
 ---
 
-## TEST-002 — Refund Outside 30 Days
+## TEST-002 — Refund Request Outside the 30 Days Windows
 
 # Objective
 
