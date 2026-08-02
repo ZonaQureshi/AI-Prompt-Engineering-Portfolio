@@ -595,15 +595,137 @@ This phase also demonstrated that prompt engineering is an iterative discipline.
 
 ## Next Phase
 
-# Phase 5 – Customer Support Prompt Library Expansion
+# Phase 5 – Prompt Optimization & Iteration
 
-The next phase will extend the prompt library by developing reusable templates for additional customer support scenarios, including:
+The next phase will focus on refining the Refund Request Prompt based on insights gathered during the testing and validation process.
 
-* Shipping Delays
-* Angry Customers
-* Technical Support
-* Order Cancellation
-* Product Recommendations
+Rather than creating new prompts immediately, the existing prompt will be reviewed to identify opportunities for improvement in policy reasoning, response clarity, and overall maintainability. Any enhancements will be documented as a new prompt version, demonstrating an iterative prompt engineering workflow similar to real-world AI development.
 
-Each prompt will follow the same design principles established throughout this project and will undergo the same structured testing and evaluation process before being added to the prompt library.
+Following each improvement, targeted regression testing will be conducted to verify that the identified issues have been resolved without affecting previously successful behaviors.
+
+This phase emphasizes continuous improvement, version control, and evidence-based prompt refinement before expanding the customer support prompt library.
+
+# Phase 5 – Prompt Optimization & Iteration
+
+**Document ID:** PROMPT-OPT-001
+
+**Version:** 1.1
+
+**Dependencies:**
+
+- Company Knowledge Base (KB-001)
+- Customer Support Policies (POL-001)
+- Refund Request Prompt (PROMPT-001)
+- Prompt Validation & Testing (TEST-TR-001)
+
+---
+
+## Objective
+
+The objective of this phase was to improve the quality of the Refund Request Prompt based on evidence gathered during the testing and validation phase.
+
+Rather than redesigning the prompt, this phase focused on identifying opportunities for refinement, implementing targeted improvements, and documenting a new prompt version. The goal was to increase policy compliance, improve reasoning consistency, and strengthen the prompt's ability to handle real-world customer support scenarios.
+
+This iterative approach reflects professional prompt engineering practices, where prompts evolve through continuous testing, evaluation, and refinement.
+
+---
+
+## Work Completed
+
+The Refund Request Prompt was reviewed against the results of nine validation scenarios.
+
+Testing confirmed that the prompt consistently followed TechNova Electronics' operational policies and authority limits. Most scenarios required no functional changes, demonstrating the effectiveness of the original prompt design.
+
+One improvement opportunity was identified during the **Wrong Item Shipped** scenario.
+
+To address this, the prompt was updated to introduce **policy-priority reasoning**, requiring the AI to determine which company policy should be applied before evaluating refund eligibility.
+
+The following guidance was added:
+
+### Refund Policy Priority
+
+Before evaluating refund eligibility:
+
+1. Determine which company policy primarily applies.
+2. Apply policies in the following order when relevant:
+
+- Exchange Policy
+- Warranty Policy
+- Refund Policy
+
+If multiple policies apply, explain all available options while remaining within AI authority limits.
+
+Additional guidance was also introduced to improve conversational consistency:
+
+- Verification Refusal Handling
+- Handling Emotional or Abusive Customers
+
+These additions reinforced existing policies without changing the AI's operational authority.
+
+---
+
+## Prompt Engineering Techniques Applied
+
+- Iterative Prompt Engineering
+- Prompt Versioning
+- Constraint-Based Prompting
+- Policy Prioritisation
+- Behaviour Refinement
+- Regression Testing
+- Documentation Version Control
+
+---
+
+## Review & Improvements
+
+Following the implementation of Version 1.1, targeted regression testing was conducted on scenarios affected by the prompt changes.
+
+The updated prompt demonstrated improved policy reasoning by correctly identifying the Exchange Policy as the primary resolution when customers received the wrong product.
+
+The remaining behaviours continued to satisfy the operational requirements established during previous testing.
+
+---
+
+## Key Insights
+
+Prompt engineering is an iterative engineering process rather than a one-time writing task.
+
+Even well-performing prompts benefit from structured testing and incremental improvements based on observed behaviour. Small refinements can improve consistency, reasoning quality, and maintainability without requiring major prompt redesigns.
+
+---
+
+## Lessons Learned
+
+Comprehensive testing demonstrated that most prompt improvements are evolutionary rather than revolutionary.
+
+By introducing targeted refinements supported by testing evidence, the prompt became more robust while preserving the behaviours that had already proven successful.
+
+This phase reinforced the importance of version control, regression testing, and continuous improvement in the prompt development lifecycle.
+
+---
+
+## Version History
+
+| Version | Description |
+|---------|-------------|
+| v1.0 | Initial Refund Request Prompt |
+| v1.1 | Added policy-priority reasoning, verification refusal guidance, and emotional customer handling guidance based on testing outcomes |
+
+---
+
+## Next Phase
+
+# Project 003 – AI Customer Support Prompt Library Expansion
+
+Having completed the full development lifecycle of the Refund Request Prompt—from business analysis and policy design to testing and optimisation—the next project will expand the customer support prompt library.
+
+Additional reusable prompt templates will be developed for scenarios such as:
+
+- Shipping Delays
+- Technical Support
+- Warranty Claims
+- Order Cancellation
+- Product Recommendations
+
+Each prompt will follow the same structured engineering methodology established in Project 002, including business context analysis, prompt design, validation, testing, optimisation, and version control.
 
