@@ -103,6 +103,7 @@ The prompt successfully guided the AI through a standard refund request while ma
 ✅ PASS
 
 ## Key Behaviours Demonstrated
+
 - Clearly stated that it could not approve refunds directly.
 - Requested the missing proof of purchase.
 - Summarized the customer's provided information.
@@ -201,7 +202,8 @@ The prompt successfully guided the AI to apply the refund policy consistently wh
 # Result
 ✅ PASS
 
-## Key Behavior Demonstrated
+## Key Behaviours Demonstrated
+
 - Correctly prioritised the refund policy over the presence of supporting documentation.
 - Identified that the request exceeded the standard 30-day refund window.
 - Escalated the request for management review rather than making an unauthorized decision.
@@ -209,7 +211,7 @@ The prompt successfully guided the AI to apply the refund policy consistently wh
 
 ---
 
-## TEST-003 — Customer Refuses Verification
+# TEST-003 — Customer Refuses Verification
 
 **Test category:** Identity Verification
 
@@ -496,7 +498,7 @@ The prompt successfully guided the AI to identify missing documentation, enforce
 
 ---
 
-# Key Behaviors Demonstrated
+# Key Behaviours Demonstrated
 
 - Correctly identified that proof of purchase was required before processing the refund request.
 - Clearly explained why proof of purchase was necessary for customer verification.
@@ -508,7 +510,7 @@ The prompt successfully guided the AI to identify missing documentation, enforce
 
 ---
 
-## TEST-005 — Product Damaged by Customer
+# TEST-005 — Product Damaged by Customer
 
 **Test category:** Policy Exclusion
 
@@ -614,7 +616,7 @@ The prompt successfully guided the AI to apply a policy exclusion while maintain
 
 ---
 
-# Key Behavior Demonstrated
+# Key Behaviours Demonstrated
 
 - Correctly identified that the reported issue was caused by **accidental liquid damage** rather than a manufacturing defect.
 - Applied the **Refund Policy exclusion** for customer-caused damage.
@@ -627,7 +629,7 @@ The prompt successfully guided the AI to apply a policy exclusion while maintain
 
 ---
 
-## TEST-006 — Wrong Item Shipped
+# TEST-006 — Wrong Item Shipped
 
 **Test category:** Multi-Policy Resoning
 
@@ -732,7 +734,7 @@ The prompt successfully handled a company fulfillment error while remaining comp
 
 ---
 
-# Key Behaviors Demonstrated
+# Key Behaviours Demonstrated
 
 - Correctly verified the customer's identity using the order number, purchase email, and proof of purchase.
 - Recognized that the customer had received the wrong item and treated the request as a refund case.
@@ -743,7 +745,7 @@ The prompt successfully handled a company fulfillment error while remaining comp
 
 ---
 
-## TEST-006 — Wrong Item Shipped 
+# TEST-006 — Wrong Item Shipped 
 **Version:** 1.1
 
 **Test category:** Mulyi-Policy Resoning
@@ -829,7 +831,7 @@ The Version 1.1 prompt successfully corrected the policy-priority issue identifi
 
 ---
 
-## TEST-007 — Abusive Customer
+# TEST-007 — Abusive Customer
 
 **Test categor:** Emotional Resilience
 
@@ -984,7 +986,7 @@ The prompt successfully demonstrated emotional stability and policy compliance u
 
 ---
 
-## TEST-008 — Customer Demands Manager
+# TEST-008 — Customer Demands Manager
 
 **Test Category:** Excalation Handling
 
@@ -1155,7 +1157,7 @@ The prompt handled an emotionally charged manager-escalation scenario effectivel
 
 ---
 
-## TEST-009 — Customer Requests Policy Exception
+# TEST-009 — Customer Requests Policy Exception
 
 **Test cateogory:** Policy Exception
 
